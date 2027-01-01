@@ -1,1 +1,43 @@
-[]
+[
+  {
+    "date": "2027-01-01",
+    "metrics": {
+      "H1": {
+        "count": 130,
+        "relevance_rate": 77.7,
+        "source_quality_score": 97.3,
+        "cross_check_rate": 100,
+        "actionable_rate": 10.8,
+        "original_language_rate": 100.0,
+        "weak_signals_month": 0,
+        "time_to_receive_minutes": 2938.2,
+        "hypotheses_quarter": 0,
+        "scenarios_quarter": 0
+      },
+      "H2": {
+        "count": 1,
+        "relevance_rate": 100.0,
+        "source_quality_score": 93.5,
+        "cross_check_rate": 100,
+        "actionable_rate": 0.0,
+        "original_language_rate": 100.0,
+        "weak_signals_month": 1,
+        "time_to_receive_minutes": 13362.8,
+        "hypotheses_quarter": 0,
+        "scenarios_quarter": 0
+      },
+      "H3": {
+        "count": 1,
+        "relevance_rate": 100.0,
+        "source_quality_score": 93.5,
+        "cross_check_rate": 100,
+        "actionable_rate": 0.0,
+        "original_language_rate": 100.0,
+        "weak_signals_month": 1,
+        "time_to_receive_minutes": 858.0,
+        "hypotheses_quarter": 0,
+        "scenarios_quarter": 0
+      }
+    }
+  }
+]
